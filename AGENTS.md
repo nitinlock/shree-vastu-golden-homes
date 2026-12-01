@@ -1,3 +1,12 @@
+# Project rules
+
+- Enquiry forms build a prefilled WhatsApp link (src/lib/whatsapp.ts) instead of storing submissions — the owner chose WhatsApp as the only destination.
+- Project, listing and service content lives in typed files under src/data/ — one source for cards, filters and detail pages.
+- Listing filters live in URL search params via each route's validateSearch + src/lib/filters.ts — shareable, back-button friendly links.
+- Radix SelectValue gets explicit children (the selected label) — otherwise it renders empty during SSR.
+- Brand colours are tokens in src/styles.css (navy, gold, whatsapp); components never use raw colour utilities.
+- Generated photos sit in src/assets/img, resized to ≤1800px — keeps pages light.
+
 <!-- LOVABLE:BEGIN -->
 > [!IMPORTANT]
 > This project is connected to [Lovable](https://lovable.dev). Avoid rewriting
